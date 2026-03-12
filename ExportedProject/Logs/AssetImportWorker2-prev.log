@@ -1,0 +1,718 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.10f1 (e35f0c77bd8e) revision 14901004'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'en' Physical Memory: 32212 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-clewis" at "2026-03-10T18:26:24.3556823Z"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-03-10T18:26:24Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.10f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker2
+-projectPath
+C:/Unity/ExportedProject
+-logFile
+Logs/AssetImportWorker2.log
+-srvPort
+53123
+-licensingIpc
+LicenseClient-clewis
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Unity/ExportedProject
+C:/Unity/ExportedProject
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [21908]  Target information:
+
+Player connection [21908]  * "[IP] 192.168.250.136 [Port] 0 [Flags] 2 [Guid] 3569506390 [EditorId] 3569506390 [Version] 1048832 [Id] WindowsEditor(7,CL-8PY4QH4) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [21908] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [21908] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.10f1 (e35f0c77bd8e)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Unity/ExportedProject/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA RTX PRO 500 Blackwell Generation Laptop GPU (ID=0x2db9)
+    Vendor:   NVIDIA
+    VRAM:     5841 MB
+    Driver:   32.0.15.7376
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56356
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              233fbcb0ea4244688b8302353e571c51
+  Correlation Id:          7619575b71012c4a129c661a52fa4c14
+  External correlation Id: 1296704360782445137
+  Machine Id:              Ek5NFW3nArXAZBe7DALkeUHenew=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-clewis" (connect: 0.00s, validation: 0.00s, handshake: 0.93s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-clewis-notifications" at "2026-03-10T18:26:25.2870861Z"
+[Licensing::Module] Licensing Background thread has ended after 0.93s
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002664 seconds.
+- Loaded All Assemblies, in  0.337 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.343 seconds
+Domain Reload Profiling: 678ms
+	BeginReloadAssembly (110ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (29ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (41ms)
+	LoadAllAssembliesAndSetupDomain (146ms)
+		LoadAssemblies (108ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (142ms)
+			TypeCache.Refresh (141ms)
+				TypeCache.ScanAssembly (127ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (344ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (313ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (40ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (71ms)
+			ProcessInitializeOnLoadAttributes (136ms)
+			ProcessInitializeOnLoadMethodAttributes (63ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-WQ2B-G8TK-ZPPZ-24NJ-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 20067567199766-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Unloading broken assembly Assets/Plugins/Unity.TextMeshPro.dll, this assembly can cause crashes in the runtime
+- Loaded All Assemblies, in  0.321 seconds
+Could not load signature of TMPro.TMP_FontAsset:get_faceInfo due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:set_faceInfo due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_glyphTable due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:set_glyphTable due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_glyphLookupTable due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_usedGlyphRects due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:set_usedGlyphRects due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_freeGlyphRects due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:set_freeGlyphRects due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_atlasRenderMode due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:set_atlasRenderMode due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:CreateFontAsset due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_SpriteAsset:get_faceInfo due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_SpriteAsset:set_faceInfo due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Could not load signature of TMPro.TMP_SpriteAsset:get_faceInfo due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_SpriteAsset:set_faceInfo due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_faceInfo due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:set_faceInfo due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_glyphTable due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:set_glyphTable due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_glyphLookupTable due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_usedGlyphRects due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:set_usedGlyphRects due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_freeGlyphRects due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:set_freeGlyphRects due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_atlasRenderMode due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:set_atlasRenderMode due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:CreateFontAsset due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.317 seconds
+Domain Reload Profiling: 636ms
+	BeginReloadAssembly (152ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (29ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (21ms)
+	LoadAllAssembliesAndSetupDomain (107ms)
+		LoadAssemblies (164ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (26ms)
+			TypeCache.Refresh (21ms)
+				TypeCache.ScanAssembly (16ms)
+			BuildScriptInfoCaches (2ms)
+			ResolveRequiredComponents (2ms)
+	FinalizeReload (317ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (236ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (2ms)
+			BeforeProcessingInitializeOnLoad (84ms)
+			ProcessInitializeOnLoadAttributes (113ms)
+			ProcessInitializeOnLoadMethodAttributes (30ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 127 unused Assets / (3.9 KB). Loaded Objects now: 879.
+Memory consumption went from 67.3 MB to 67.3 MB.
+Total: 3.293000 ms (FindLiveObjects: 0.055700 ms CreateObjectMapping: 0.009900 ms MarkObjects: 3.170600 ms  DeleteObjects: 0.055300 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 393380.126147 seconds.
+  path: Assets/Mesh/pCube26.asset
+  artifactKey: Guid(0c23f5ca3d0d19e42bf22ef704becd4d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Mesh/pCube26.asset using Guid(0c23f5ca3d0d19e42bf22ef704becd4d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '083680bd847f4bbbc2645cef75c7152d') in 0.0893084 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Mesh/pCube8_0.asset
+  artifactKey: Guid(9edf48ce4cbaa2d48be2310764825d99) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Mesh/pCube8_0.asset using Guid(9edf48ce4cbaa2d48be2310764825d99) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9de20aad3ed487851250bc8e845b8fa0') in 0.0156527 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Material/slugOutUV.mat
+  artifactKey: Guid(ff8d6fd2bdd28c2488a19d24b7182c3b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Material/slugOutUV.mat using Guid(ff8d6fd2bdd28c2488a19d24b7182c3b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6cf0aacf4a5802a2e7896d529839d092') in 0.0602377 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/AnimationClip/Take 001_5.anim
+  artifactKey: Guid(186cb31ced54a0a46a65b73d4fffabc4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/AnimationClip/Take 001_5.anim using Guid(186cb31ced54a0a46a65b73d4fffabc4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5dab13bb3224a01594113c661076120a') in 0.0357847 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000156 seconds.
+  path: Assets/Plugins/UnityEngine.UI.dll
+  artifactKey: Guid(d3e719b59ab71ba3f6b398058c866280) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Plugins/UnityEngine.UI.dll using Guid(d3e719b59ab71ba3f6b398058c866280) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5c7d6605097b6fddbd885e944eaab9e9') in 0.0315244 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/Plugins/CommonScripts.dll
+  artifactKey: Guid(0c0892a23ac130e71835534758923079) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Plugins/CommonScripts.dll using Guid(0c0892a23ac130e71835534758923079) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '88524d683c31ebddf7dc17c15b6893bc') in 0.0214569 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000299 seconds.
+  path: Assets/AnimatorController/Strider_2020.controller
+  artifactKey: Guid(a8d3df401c0963149b54aa51e9b07ccb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/AnimatorController/Strider_2020.controller using Guid(a8d3df401c0963149b54aa51e9b07ccb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '21df9337c1cf637b40d55466f7c0aeb3') in 0.0240714 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Mesh/monnokReady4Texture3_pCube10.asset
+  artifactKey: Guid(411fbbce065ebd14886173a606dd142a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Mesh/monnokReady4Texture3_pCube10.asset using Guid(411fbbce065ebd14886173a606dd142a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3a498c6612c5141d46110cdcf9c3eec9') in 0.0190714 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Plugins/VuforiaScripts.dll
+  artifactKey: Guid(9154e2a6a12d6ed30d01a333d3485b65) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Plugins/VuforiaScripts.dll using Guid(9154e2a6a12d6ed30d01a333d3485b65) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a87909f74ddb5d62184f59c86fccffb7') in 0.0149461 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/Mesh/pCube41.asset
+  artifactKey: Guid(05a3fb7f0dbbc6444b9ae2aa7cfb1c4f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Mesh/pCube41.asset using Guid(05a3fb7f0dbbc6444b9ae2aa7cfb1c4f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd178ecc77ee96041b667c0c53ac255cc') in 0.0157038 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000191 seconds.
+  path: Assets/Mesh/polySurface7.asset
+  artifactKey: Guid(34bd20877e0d66244823662fde3b10b5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Mesh/polySurface7.asset using Guid(34bd20877e0d66244823662fde3b10b5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6224bbd20ab9afbdb558ccebece637b0') in 0.0196312 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/AnimationClip/Take 001_3.anim
+  artifactKey: Guid(dcceac6875597f94ebe068d0d7b2511a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/AnimationClip/Take 001_3.anim using Guid(dcceac6875597f94ebe068d0d7b2511a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '80544af1e7bfa71c7fb854a526922cdc') in 0.0268889 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000521 seconds.
+  path: Assets/AnimationClip/Take 001.anim
+  artifactKey: Guid(a6910634f01163c4bb8c52ad45e68f40) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/AnimationClip/Take 001.anim using Guid(a6910634f01163c4bb8c52ad45e68f40) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '767e6a5466c77747074310f81723e3ac') in 0.0337811 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000106 seconds.
+  path: Assets/Mesh/pCube6_0.asset
+  artifactKey: Guid(fa295fe2bfedd564a80eb0ad9d4564e4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Mesh/pCube6_0.asset using Guid(fa295fe2bfedd564a80eb0ad9d4564e4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6c6ada61b54e5249a7ef114e5b523c8b') in 0.0195921 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/Resources/LineBreaking Leading Characters.txt
+  artifactKey: Guid(663a764f5f51c3e4481c3d5f06128db2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/LineBreaking Leading Characters.txt using Guid(663a764f5f51c3e4481c3d5f06128db2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '54c82061c7ead742283c00a9a63b7c63') in 0.0165498 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000072 seconds.
+  path: Assets/Mesh/polySurface17.asset
+  artifactKey: Guid(209f4be557845e54aaf7a7144899fbc4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Mesh/polySurface17.asset using Guid(209f4be557845e54aaf7a7144899fbc4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f78aa731ef621f2c05f6541bfb81575b') in 0.0157121 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000215 seconds.
+  path: Assets/Material/wood3.mat
+  artifactKey: Guid(85301c5e74e052544a2d9e308924b5f5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Material/wood3.mat using Guid(85301c5e74e052544a2d9e308924b5f5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '12e158b100e632397c1f51310bf4cc07') in 0.0163694 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Mesh/pCube20.asset
+  artifactKey: Guid(b017a781b95168c4082d546bf458a4a8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Mesh/pCube20.asset using Guid(b017a781b95168c4082d546bf458a4a8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '79b12c9e01d81988c937e30cee3ada34') in 0.0201159 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000116 seconds.
+  path: Assets/Resources/LineBreaking Following Characters.txt
+  artifactKey: Guid(d2fd4e7cbcf0b934bae8cff27689007b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/LineBreaking Following Characters.txt using Guid(d2fd4e7cbcf0b934bae8cff27689007b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '959ac01af31e994f0620a29249b07e3a') in 0.015139 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000157 seconds.
+  path: Assets/Plugins/System.Runtime.CompilerServices.Unsafe.dll
+  artifactKey: Guid(8f5abbffcf2903ce2a87297afbb7b1fc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Plugins/System.Runtime.CompilerServices.Unsafe.dll using Guid(8f5abbffcf2903ce2a87297afbb7b1fc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd1dd243c7bd42db5a368bd403601c991') in 0.0133176 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/Mesh/pCube21.asset
+  artifactKey: Guid(f9c4b60dc73e3aa4fb986d804f35d260) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Mesh/pCube21.asset using Guid(f9c4b60dc73e3aa4fb986d804f35d260) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '19353d60aed50abc923461b92f23734a') in 0.0147824 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000146 seconds.
+  path: Assets/AnimatorController/Ghhhk_2020.controller
+  artifactKey: Guid(c091e5989c5003849ac8c563766d0328) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/AnimatorController/Ghhhk_2020.controller using Guid(c091e5989c5003849ac8c563766d0328) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '78eb9a22692a9afddee245f8d785b79e') in 0.0205767 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Mesh/pCube29.asset
+  artifactKey: Guid(676febc4882aaae488b602beb3ec9524) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Mesh/pCube29.asset using Guid(676febc4882aaae488b602beb3ec9524) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4691e5291927916dd2e681f302848c75') in 0.0134806 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/Mesh/polySurface12.asset
+  artifactKey: Guid(1c32dcfb15d0ef74fbc4e74cc20cc12a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Mesh/polySurface12.asset using Guid(1c32dcfb15d0ef74fbc4e74cc20cc12a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4e65e2cb2063fbf36ec35e17a987915f') in 0.0133833 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/Mesh/pCube25.asset
+  artifactKey: Guid(b8ffe66f52cf1404cbe31ac634078b0b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Mesh/pCube25.asset using Guid(b8ffe66f52cf1404cbe31ac634078b0b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '752aed81ee31f815a97d630b840e80ec') in 0.0136781 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Mesh/polySurface20.asset
+  artifactKey: Guid(17a8d0b9e749c0c479d3fd331f30aa12) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Mesh/polySurface20.asset using Guid(17a8d0b9e749c0c479d3fd331f30aa12) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '15122b89a5aa38a6ecdef5ea79cc2ba3') in 0.0143755 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000117 seconds.
+  path: Assets/Mesh/pCube27.asset
+  artifactKey: Guid(a7a2c0f72378f8a4c927bf9eed9a0446) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Mesh/pCube27.asset using Guid(a7a2c0f72378f8a4c927bf9eed9a0446) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '88c7cda6490e18832d7ace04dbf9b255') in 0.0135998 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000079 seconds.
+  path: Assets/Material/Kintan_Strider2.mat
+  artifactKey: Guid(26b29885efb4c2647b2d1ff9d53087ae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Material/Kintan_Strider2.mat using Guid(26b29885efb4c2647b2d1ff9d53087ae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '72fd914a660dd5b91d4f37c096b1d95f') in 0.0153384 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Material/monnok_upgradeIn2 (2).mat
+  artifactKey: Guid(95126552bc1b6b14684ebbff2024bfc5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Material/monnok_upgradeIn2 (2).mat using Guid(95126552bc1b6b14684ebbff2024bfc5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '326671e4f84bb5f707162dc9cdff30c0') in 0.0164217 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.010578 seconds.
+  path: Assets/Resources/MessageBox.prefab
+  artifactKey: Guid(a7fada90f80c3a24cb1f5ffa157a0ac2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/MessageBox.prefab using Guid(a7fada90f80c3a24cb1f5ffa157a0ac2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '339cf05130a03318bdbad6cf9d35ec3f') in 0.0341391 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 54
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Scripts/Assembly-CSharp/Assets/UserReporting/Scripts/Plugin/ILogListener.cs
+  artifactKey: Guid(822126192343a9f47b40475a25d65519) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Assembly-CSharp/Assets/UserReporting/Scripts/Plugin/ILogListener.cs using Guid(822126192343a9f47b40475a25d65519) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2531ed6ae377dd51037b239872da223d') in 0.0159628 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000099 seconds.
+  path: Assets/Scripts/Assembly-CSharp/UserReportingPlatformType.cs
+  artifactKey: Guid(041ef3230140e3091372bb46fa22a15f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Assembly-CSharp/UserReportingPlatformType.cs using Guid(041ef3230140e3091372bb46fa22a15f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3c29ca6d9109a948f7be5ea3431e7e1f') in 0.0133439 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/Resources/fonts & materials/LiberationSans SDF - Fallback.asset
+  artifactKey: Guid(d1c435ec446fbc843bd99642ef118ca7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/fonts & materials/LiberationSans SDF - Fallback.asset using Guid(d1c435ec446fbc843bd99642ef118ca7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter)Failed to build search index for Assets/Resources/fonts & materials/LiberationSans SDF - Fallback.asset
+System.TypeLoadException: Could not load type of field 'TMPro.TMP_FontAsset:m_FaceInfo' (4) due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+  at (wrapper managed-to-native) System.RuntimeTypeHandle.type_is_assignable_from(System.Type,System.Type)
+  at System.RuntimeTypeHandle.CanCastTo (System.RuntimeType type, System.RuntimeType target) [0x00000] in <41d29b352f6a475ab1bf7c6628b82790>:0 
+  at System.RuntimeType.IsAssignableFrom (System.Type c) [0x00020] in <41d29b352f6a475ab1bf7c6628b82790>:0 
+  at UnityEditor.Search.CustomIndexers.HasCustomIndexers (System.Type type, System.Boolean multiLevel) [0x0003c] in <e5e60b34d51d47fbbbfacfb81405fd89>:0 
+  at UnityEditor.Search.ObjectIndexer.HasCustomIndexers (System.Type type, System.Boolean multiLevel) [0x00001] in <e5e60b34d51d47fbbbfacfb81405fd89>:0 
+  at UnityEditor.Search.AssetIndexer.IndexDocument (System.String path, System.Boolean checkIfDocumentExists) [0x00121] in <e5e60b34d51d47fbbbfacfb81405fd89>:0 
+  at UnityEditor.Search.SearchIndexArtifactImporter.OnImportAsset (UnityEditor.AssetImporters.AssetImportContext ctx) [0x0005a] in <e5e60b34d51d47fbbbfacfb81405fd89>:0 
+ -> (artifact id: 'e8f324c05851cb10097f060fc60c0145') in 0.0174844 seconds
+  ERROR: Import of 'Assets/Resources/fonts & materials/LiberationSans SDF - Fallback.asset' had errors: Failed to build search index for Assets/Resources/fonts & materials/LiberationSans SDF - Fallback.asset
+System.TypeLoadException: Could not load type of field 'TMPro.TMP_FontAsset:m_FaceInfo' (4) due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+  at (wrapper managed-to-native) System.RuntimeTypeHandle.type_is_assignable_from(System.Type,System.Type)
+  at System.RuntimeTypeHandle.CanCastTo (System.RuntimeType type, System.RuntimeType target) [0x00000] in <41d29b352f6a475ab1bf7c6628b82790>:0 
+  at System.RuntimeType.IsAssignableFrom (System.Type c) [0x00020] in <41d29b352f6a475ab1bf7c6628b82790>:0 
+  at UnityEditor.Search.CustomIndexers.HasCustomIndexers (System.Type type, System.Boolean multiLevel) [0x0003c] in <e5e60b34d51d47fbbbfacfb81405fd89>:0 
+  at UnityEditor.Search.ObjectIndexer.HasCustomIndexers (System.Type type, System.Boolean multiLevel) [0x00001] in <e5e60b34d51d47fbbbfacfb81405fd89>:0 
+  at UnityEditor.Search.AssetIndexer.IndexDocument (System.String path, System.Boolean checkIfDocumentExists) [0x00121] in <e5e60b34d51d47fbbbfacfb81405fd89>:0 
+  at UnityEditor.Search.SearchIndexArtifactImporter.OnImportAsset (UnityEditor.AssetImporters.AssetImportContext ctx) [0x0005a] in <e5e60b34d51d47fbbbfacfb81405fd89>:0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000117 seconds.
+  path: Assets/Resources/fonts & materials/LiberationSans SDF.asset
+  artifactKey: Guid(07f79413d6539e746a80cca60af133dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/fonts & materials/LiberationSans SDF.asset using Guid(07f79413d6539e746a80cca60af133dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter)Failed to build search index for Assets/Resources/fonts & materials/LiberationSans SDF.asset
+System.TypeLoadException: Could not load type of field 'TMPro.TMP_FontAsset:m_FaceInfo' (4) due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+  at (wrapper managed-to-native) System.RuntimeTypeHandle.type_is_assignable_from(System.Type,System.Type)
+  at System.RuntimeTypeHandle.CanCastTo (System.RuntimeType type, System.RuntimeType target) [0x00000] in <41d29b352f6a475ab1bf7c6628b82790>:0 
+  at System.RuntimeType.IsAssignableFrom (System.Type c) [0x00020] in <41d29b352f6a475ab1bf7c6628b82790>:0 
+  at UnityEditor.Search.CustomIndexers.HasCustomIndexers (System.Type type, System.Boolean multiLevel) [0x0003c] in <e5e60b34d51d47fbbbfacfb81405fd89>:0 
+  at UnityEditor.Search.ObjectIndexer.HasCustomIndexers (System.Type type, System.Boolean multiLevel) [0x00001] in <e5e60b34d51d47fbbbfacfb81405fd89>:0 
+  at UnityEditor.Search.AssetIndexer.IndexDocument (System.String path, System.Boolean checkIfDocumentExists) [0x00121] in <e5e60b34d51d47fbbbfacfb81405fd89>:0 
+  at UnityEditor.Search.SearchIndexArtifactImporter.OnImportAsset (UnityEditor.AssetImporters.AssetImportContext ctx) [0x0005a] in <e5e60b34d51d47fbbbfacfb81405fd89>:0 
+ -> (artifact id: 'c61b0cd2f44e6be9f5f58cf5b9f60252') in 0.0115301 seconds
+  ERROR: Import of 'Assets/Resources/fonts & materials/LiberationSans SDF.asset' had errors: Failed to build search index for Assets/Resources/fonts & materials/LiberationSans SDF.asset
+System.TypeLoadException: Could not load type of field 'TMPro.TMP_FontAsset:m_FaceInfo' (4) due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+  at (wrapper managed-to-native) System.RuntimeTypeHandle.type_is_assignable_from(System.Type,System.Type)
+  at System.RuntimeTypeHandle.CanCastTo (System.RuntimeType type, System.RuntimeType target) [0x00000] in <41d29b352f6a475ab1bf7c6628b82790>:0 
+  at System.RuntimeType.IsAssignableFrom (System.Type c) [0x00020] in <41d29b352f6a475ab1bf7c6628b82790>:0 
+  at UnityEditor.Search.CustomIndexers.HasCustomIndexers (System.Type type, System.Boolean multiLevel) [0x0003c] in <e5e60b34d51d47fbbbfacfb81405fd89>:0 
+  at UnityEditor.Search.ObjectIndexer.HasCustomIndexers (System.Type type, System.Boolean multiLevel) [0x00001] in <e5e60b34d51d47fbbbfacfb81405fd89>:0 
+  at UnityEditor.Search.AssetIndexer.IndexDocument (System.String path, System.Boolean checkIfDocumentExists) [0x00121] in <e5e60b34d51d47fbbbfacfb81405fd89>:0 
+  at UnityEditor.Search.SearchIndexArtifactImporter.OnImportAsset (UnityEditor.AssetImporters.AssetImportContext ctx) [0x0005a] in <e5e60b34d51d47fbbbfacfb81405fd89>:0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000092 seconds.
+  path: Assets/Scripts/Assembly-CSharp/AugmentationObject.cs
+  artifactKey: Guid(e02068810254d2b3e00039719ac4882e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Assembly-CSharp/AugmentationObject.cs using Guid(e02068810254d2b3e00039719ac4882e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '291eaa122c9d1f172ed3106b3ea0a749') in 0.0155203 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000108 seconds.
+  path: Assets/Resources/fonts & materials/LiberationSans SDF - Drop Shadow.mat
+  artifactKey: Guid(afc408dd5ddcfb446b7efa88e724e940) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/fonts & materials/LiberationSans SDF - Drop Shadow.mat using Guid(afc408dd5ddcfb446b7efa88e724e940) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9c64666121255b8557f491fa710e9b68') in 0.0162737 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Sprite/GamePieceIcon.asset
+  artifactKey: Guid(2942d3b308db6b54cb8f83d658f30820) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprite/GamePieceIcon.asset using Guid(2942d3b308db6b54cb8f83d658f30820) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '18dbbf91b561b63b3cd2a3246c2373d3') in 0.0176965 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Scripts/Assembly-CSharp/VuMarkUtilities.cs
+  artifactKey: Guid(c5c7bb9b45c848599e7fa17dc9f55ee1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Assembly-CSharp/VuMarkUtilities.cs using Guid(c5c7bb9b45c848599e7fa17dc9f55ee1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c1af6305b46fac6aedae3462879e9327') in 0.0150805 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000119 seconds.
+  path: Assets/Sprite/info.asset
+  artifactKey: Guid(19ac11a164c3d0347a024abcab2e4c98) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprite/info.asset using Guid(19ac11a164c3d0347a024abcab2e4c98) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd4ad3b8b4a4d37a23e6b864ab3d1547c') in 0.0135532 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Sprite/Ngok.asset
+  artifactKey: Guid(30a6285415bca934ab4ee2e73880a342) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprite/Ngok.asset using Guid(30a6285415bca934ab4ee2e73880a342) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '547efd5e5d2f6dc87e3266799c7762cd') in 0.0147587 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Resources/shaders/tmp_sprite.shader
+  artifactKey: Guid(6776d5a2ef6c076429b1b73e03cf8243) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/shaders/tmp_sprite.shader using Guid(6776d5a2ef6c076429b1b73e03cf8243) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7cacc1ca42c2be86687f7c96b334425e') in 0.0152053 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000062 seconds.
+  path: Assets/Texture2D/Table_Marker_scaled.png
+  artifactKey: Guid(bbddc6cacd2e4204abc1cc55fddf9ea0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Texture2D/Table_Marker_scaled.png using Guid(bbddc6cacd2e4204abc1cc55fddf9ea0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '47fcc15bc32f16e5e095dd337e97bbb6') in 0.0364397 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/Sprite/background_white.asset
+  artifactKey: Guid(b000e53dbccf4064e8d40f7592d27daf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprite/background_white.asset using Guid(b000e53dbccf4064e8d40f7592d27daf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a0f2aa4bbd35b730461accd0eb43d7bb') in 0.0158597 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Texture2D/dice.png
+  artifactKey: Guid(6ed9b9f72b4e66f46bba28b3b1925f00) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Texture2D/dice.png using Guid(6ed9b9f72b4e66f46bba28b3b1925f00) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3f74e8479ce385255843a20d53a3bcc4') in 0.0190725 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000250 seconds.
+  path: Assets/Resources/shaders/tmp_sdf-surface.shader
+  artifactKey: Guid(4e144da98e499264c900711959abe990) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/shaders/tmp_sdf-surface.shader using Guid(4e144da98e499264c900711959abe990) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '14ae5973e3f06e274ce320a0ddd642d2') in 0.0175836 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000086 seconds.
+  path: Assets/Scripts/Assembly-CSharp/FramerateMonitor.cs
+  artifactKey: Guid(e6a4989a0c1c9c9ad558307e9ae90589) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Assembly-CSharp/FramerateMonitor.cs using Guid(e6a4989a0c1c9c9ad558307e9ae90589) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '07cb282462bccf3f592e7bfad4c5d6b8') in 0.0165506 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000117 seconds.
+  path: Assets/Sprite/Molator.asset
+  artifactKey: Guid(2e2a42999895d15409475bd5df6f77f4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprite/Molator.asset using Guid(2e2a42999895d15409475bd5df6f77f4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '129b85a9a27d9abc8a47cf996493e0d4') in 0.0176515 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Shader/Custom_VideoBackground.shader
+  artifactKey: Guid(ace0dcec48ff5c34a94371311d74a57e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Shader/Custom_VideoBackground.shader using Guid(ace0dcec48ff5c34a94371311d74a57e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '47dc43d38bdc130ccedf9f5a02ed516d') in 0.0150817 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Resources/shaders/tmp_bitmap.shader
+  artifactKey: Guid(6a82eb35c27833a4c8723ad5dbbfbe5d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/shaders/tmp_bitmap.shader using Guid(6a82eb35c27833a4c8723ad5dbbfbe5d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '29842f8e4b63a4c32ec1e76b58708698') in 0.014084 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000103 seconds.
+  path: Assets/Scripts/Assembly-CSharp/UserReportingMonitor.cs
+  artifactKey: Guid(c0537d170ad12e9e6e35b677cf25f1d1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Assembly-CSharp/UserReportingMonitor.cs using Guid(c0537d170ad12e9e6e35b677cf25f1d1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '95e22511fd0596ee2fb9d1a1b67345f5') in 0.0126494 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000077 seconds.
+  path: Assets/Resources/shaders/tmp_sdf-mobile.shader
+  artifactKey: Guid(d2806ec2a46e7e6458699b464fb26d50) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resources/shaders/tmp_sdf-mobile.shader using Guid(d2806ec2a46e7e6458699b464fb26d50) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8ab0de2917ffe4966e409b33e60ff964') in 0.0133613 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Sprite/close.asset
+  artifactKey: Guid(f89c8c1534687f34793349659f9acaea) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprite/close.asset using Guid(f89c8c1534687f34793349659f9acaea) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '59cf4047cc39dcbbb9909bc383607fa8') in 0.0126115 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Texture2D/LiberationSans SDF Atlas.png
+  artifactKey: Guid(b7068ba8c428fdb48a773bae6bfef11b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Texture2D/LiberationSans SDF Atlas.png using Guid(b7068ba8c428fdb48a773bae6bfef11b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e377fc2ce05861cda588c602053cb611') in 0.0172098 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Texture2D/slugOutUV.png
+  artifactKey: Guid(dbc6b0e78c140b345ad65ee48d7b48c1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Texture2D/slugOutUV.png using Guid(dbc6b0e78c140b345ad65ee48d7b48c1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '21cd5049c4b5a2a23a996876e315b463') in 0.0156764 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

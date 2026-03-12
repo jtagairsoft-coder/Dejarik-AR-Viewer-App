@@ -1,0 +1,361 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.10f1 (e35f0c77bd8e) revision 14901004'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-iKSe8qPE7hrxnlgzs4jid" at "2026-03-12T07:30:26.7165322Z"
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'en' Physical Memory: 32212 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-03-12T07:30:26Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.10f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker2
+-projectPath
+C:/Unity/ExportedProject
+-logFile
+Logs/AssetImportWorker2.log
+-srvPort
+54063
+-licensingIpc
+LicenseClient-iKSe8qPE7hrxnlgzs4jid
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Unity/ExportedProject
+C:/Unity/ExportedProject
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [13804]  Target information:
+
+Player connection [13804]  * "[IP] 192.168.11.117 [Port] 0 [Flags] 2 [Guid] 1973925665 [EditorId] 1973925665 [Version] 1048832 [Id] WindowsEditor(7,CL-8PY4QH4) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [13804] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [13804] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.10f1 (e35f0c77bd8e)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Unity/ExportedProject/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA RTX PRO 500 Blackwell Generation Laptop GPU (ID=0x2db9)
+    Vendor:   NVIDIA
+    VRAM:     5841 MB
+    Driver:   32.0.15.7376
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56448
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              1de051af86064d13a10c690bf9fd30ea
+  Correlation Id:          f638537d68af78d3a8e2d3a34c30f4bc
+  External correlation Id: 4385198989125663087
+  Machine Id:              Ek5NFW3nArXAZBe7DALkeUHenew=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-iKSe8qPE7hrxnlgzs4jid" (connect: 0.00s, validation: 0.01s, handshake: 0.73s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-iKSe8qPE7hrxnlgzs4jid-notifications" at "2026-03-12T07:30:27.4565051Z"
+[Licensing::Module] Licensing Background thread has ended after 0.74s
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.006081 seconds.
+- Loaded All Assemblies, in  0.467 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.406 seconds
+Domain Reload Profiling: 868ms
+	BeginReloadAssembly (121ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (36ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (68ms)
+	LoadAllAssembliesAndSetupDomain (224ms)
+		LoadAssemblies (120ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (218ms)
+			TypeCache.Refresh (215ms)
+				TypeCache.ScanAssembly (190ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (407ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (358ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (55ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (77ms)
+			ProcessInitializeOnLoadAttributes (131ms)
+			ProcessInitializeOnLoadMethodAttributes (90ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-WQ2B-G8TK-ZPPZ-24NJ-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 20067567199766-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Unloading broken assembly Assets/Plugins/Unity.TextMeshPro.dll, this assembly can cause crashes in the runtime
+- Loaded All Assemblies, in  0.518 seconds
+Could not load signature of TMPro.TMP_FontAsset:get_faceInfo due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:set_faceInfo due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_glyphTable due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:set_glyphTable due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_glyphLookupTable due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_usedGlyphRects due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:set_usedGlyphRects due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_freeGlyphRects due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:set_freeGlyphRects due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_atlasRenderMode due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:set_atlasRenderMode due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:CreateFontAsset due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_SpriteAsset:get_faceInfo due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_SpriteAsset:set_faceInfo due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Could not load signature of TMPro.TMP_SpriteAsset:get_faceInfo due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_SpriteAsset:set_faceInfo due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_faceInfo due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:set_faceInfo due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_glyphTable due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:set_glyphTable due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_glyphLookupTable due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_usedGlyphRects due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:set_usedGlyphRects due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_freeGlyphRects due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:set_freeGlyphRects due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:get_atlasRenderMode due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:set_atlasRenderMode due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Could not load signature of TMPro.TMP_FontAsset:CreateFontAsset due to: Could not load file or assembly 'UnityEngine.TextCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' or one of its dependencies.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.349 seconds
+Domain Reload Profiling: 865ms
+	BeginReloadAssembly (237ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (51ms)
+	RebuildCommonClasses (42ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (32ms)
+	LoadAllAssembliesAndSetupDomain (187ms)
+		LoadAssemblies (285ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (33ms)
+			TypeCache.Refresh (24ms)
+				TypeCache.ScanAssembly (15ms)
+			BuildScriptInfoCaches (4ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (350ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (247ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (2ms)
+			BeforeProcessingInitializeOnLoad (78ms)
+			ProcessInitializeOnLoadAttributes (113ms)
+			ProcessInitializeOnLoadMethodAttributes (37ms)
+			AfterProcessingInitializeOnLoad (14ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 127 unused Assets / (3.9 KB). Loaded Objects now: 880.
+Memory consumption went from 67.4 MB to 67.4 MB.
+Total: 4.616400 ms (FindLiveObjects: 0.110700 ms CreateObjectMapping: 0.017800 ms MarkObjects: 4.420800 ms  DeleteObjects: 0.065500 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 107907.967674 seconds.
+  path: Assets/Texture2D/Savrip_eye.png
+  artifactKey: Guid(3a031152ec5bcf74ebfaa4cb5b3c3387) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture2D/Savrip_eye.png using Guid(3a031152ec5bcf74ebfaa4cb5b3c3387) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c4d5301a499f20f067d428397d998971') in 0.1194553 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 22.408908 seconds.
+  path: Assets/Sprite/Houjix.asset
+  artifactKey: Guid(44eb3f5ab28b88e478b490d0f9c93589) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprite/Houjix.asset using Guid(44eb3f5ab28b88e478b490d0f9c93589) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0bfedb58d596edf8730570868087c1f0') in 0.0823312 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Sprite/sword.asset
+  artifactKey: Guid(c745d19c5fadae84d841dacdc8bf7f94) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sprite/sword.asset using Guid(c745d19c5fadae84d841dacdc8bf7f94) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '593a0ea472e4c6bed15afd25c7bfc463') in 0.0183058 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 51.572953 seconds.
+  path: Assets/Resources/MessageBox.prefab
+  artifactKey: Guid(a7fada90f80c3a24cb1f5ffa157a0ac2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/MessageBox.prefab using Guid(a7fada90f80c3a24cb1f5ffa157a0ac2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8ea384c335bacaee7c86a86722edb4ec') in 0.0662157 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 54
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.901928 seconds.
+  path: Assets/Material/Black_VumarksMaterial_644824.mat
+  artifactKey: Guid(38f767bf2cf55ea4b81666eba3c4c268) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/Black_VumarksMaterial_644824.mat using Guid(38f767bf2cf55ea4b81666eba3c4c268) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9c39cc622b97ebd2ab67d5401257f100') in 0.0633186 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Material/Houjix2.mat
+  artifactKey: Guid(69c7d5edd29872941869a54c61d6f613) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/Houjix2.mat using Guid(69c7d5edd29872941869a54c61d6f613) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0d1d06e887b03cc877d173dde0c8eb24') in 0.0238449 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Material/monnok_upgradeIn2 (2).mat
+  artifactKey: Guid(95126552bc1b6b14684ebbff2024bfc5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/monnok_upgradeIn2 (2).mat using Guid(95126552bc1b6b14684ebbff2024bfc5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'eeece00aec1d2ab6329f18617d473d6e') in 0.0232887 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Material/White_VumarksMaterial_650212.mat
+  artifactKey: Guid(1aaecb57273f2684ca49a9f3058b2667) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/White_VumarksMaterial_650212.mat using Guid(1aaecb57273f2684ca49a9f3058b2667) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f5149fc6be72844daab42d2037402770') in 0.0182005 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Resources/fonts & materials/LiberationSans SDF - Drop Shadow.mat
+  artifactKey: Guid(afc408dd5ddcfb446b7efa88e724e940) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/fonts & materials/LiberationSans SDF - Drop Shadow.mat using Guid(afc408dd5ddcfb446b7efa88e724e940) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '19c2344e63bba7cca9ef23f4e5199cd4') in 0.0353743 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Material/Ngok_Final2.mat
+  artifactKey: Guid(d17761b6101c26140997fbe437ae53b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/Ngok_Final2.mat using Guid(d17761b6101c26140997fbe437ae53b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '93cd2d48f61cdccb27c6d571f7f6b1eb') in 0.0361892 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 31.234420 seconds.
+  path: Assets/Resources/TMP Settings.asset
+  artifactKey: Guid(211cba51acc5f4e458e367e6431c3b6b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/TMP Settings.asset using Guid(211cba51acc5f4e458e367e6431c3b6b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)Fixing reference to the runtime script in scene file!
+ -> (artifact id: '1f5e07673d78c66664f64b3623bb2d93') in 0.0030372 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.018088 seconds.
+  path: Assets/Resources/VuforiaConfiguration.asset
+  artifactKey: Guid(7c608cdac1759494191f3b31d49a20e8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/VuforiaConfiguration.asset using Guid(7c608cdac1759494191f3b31d49a20e8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '99509246b5a25c8e48392f09e89f36bb') in 0.0037193 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.216153 seconds.
+  path: Assets/Resources/fonts & materials/LiberationSans SDF.asset
+  artifactKey: Guid(07f79413d6539e746a80cca60af133dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/fonts & materials/LiberationSans SDF.asset using Guid(07f79413d6539e746a80cca60af133dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)Fixing reference to the runtime script in scene file!
+ -> (artifact id: 'c69dd63abd5211e4fa4e0dc70d7da902') in 0.010342 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.016934 seconds.
+  path: Assets/Resources/fonts & materials/LiberationSans SDF - Fallback.asset
+  artifactKey: Guid(d1c435ec446fbc843bd99642ef118ca7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Resources/fonts & materials/LiberationSans SDF - Fallback.asset using Guid(d1c435ec446fbc843bd99642ef118ca7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)Fixing reference to the runtime script in scene file!
+ -> (artifact id: 'a5a0cf2f2aeeea6ee4ec7e14d55e31a0') in 0.0032982 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
